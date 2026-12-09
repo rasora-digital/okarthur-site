@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { BOOKING_URL } from '../lib/site';
+import { BOOKING_URL, CONTACT_EMAIL, LINKEDIN_URL } from '../lib/site';
 ---
 
 <Base
@@ -14,9 +14,9 @@ import { BOOKING_URL } from '../lib/site';
 
 	<div class="prose">
 		<p>
-			Email <a href="mailto:steven@okarthur.com">steven@okarthur.com</a>, or
+			Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, or
 			connect on <a
-				href="https://www.linkedin.com/in/stevenyule"
+				href={LINKEDIN_URL}
 				target="_blank"
 				rel="noopener noreferrer">LinkedIn</a
 			>.

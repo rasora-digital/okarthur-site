@@ -1,5 +1,5 @@
 /* TEAM */
-Owner: OkArthur
-Contact: steven@okarthur.com
+Owner: Steven Yule
+Contact: stevenyule1@outlook.com
 /* THANKS */
 Built with GitHub Pages.

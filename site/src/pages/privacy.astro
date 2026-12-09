@@ -1,23 +1,55 @@
 ---
 import Base from '../layouts/Base.astro';
+import { CONTACT_EMAIL } from '../lib/site';
 ---
 
 <Base
 	title="Privacy policy for okarthur.com"
-	description="OkArthur's privacy policy. The site collects no personal data. A call booked through Calendly is handled under Calendly's own privacy policy."
+	description="What personal data okarthur.com and Steven Yule's practice handle, why, who processes it, how long it is kept and how to use your rights."
 >
 	<div class="page-head">
 		<h1 class="page-title">Privacy</h1>
+		<p class="lede">
+			This notice explains what personal data this site and my practice
+			handle, and what you can do about it.
+		</p>
 	</div>
 
 	<div class="prose">
+		<h2>Who is responsible</h2>
 		<p>
-			This site collects no personal data. If you email me,
-			I use your message only to reply. To ask for your message to be updated
-			or deleted, write to <a href="mailto:steven@okarthur.com"
-				>steven@okarthur.com</a
+			I am Steven Yule, and I am responsible for the personal data described
+			here. I run this website and the practice called OkArthur from Dubai.
+			You can reach me at <a href={`mailto:${CONTACT_EMAIL}`}
+				>{CONTACT_EMAIL}</a
 			>.
 		</p>
+
+		<h2>When you visit the site</h2>
+		<p>
+			The site sets no cookies and has no forms. It does not follow you to
+			other sites. GitHub Pages hosts it and Cloudflare delivers and protects
+			it. Like any web server, they receive your IP address and details of
+			your browser when you visit. They use these to serve the pages and keep
+			the site secure.
+		</p>
+		<p>
+			I count visits with Cloudflare Web Analytics, which uses no cookies and
+			does not identify you. I see totals such as page views and the sites
+			that sent visitors here. I never see individual visitors.
+		</p>
+
+		<h2>When you email me</h2>
+		<p>
+			If you email me, I receive your name, your address and whatever your
+			message contains. I use it to reply and to discuss any work you raise.
+			My email is provided by Microsoft through Outlook.com. I keep your
+			messages only while they are useful for that conversation or for work
+			that follows. I delete them when you ask, unless the law requires me to
+			keep them.
+		</p>
+
+		<h2>When you book a call</h2>
 		<p>
 			The link to book a call opens Calendly, a separate service. If you book
 			through it, Calendly collects your name, email address and chosen time
@@ -27,5 +59,39 @@ import Base from '../layouts/Base.astro';
 				rel="noopener noreferrer">its own privacy notice</a
 			>. It passes them to me so the call can take place.
 		</p>
+
+		<h2>Why I am allowed to use it</h2>
+		<p>
+			I rely on my legitimate interest in running and protecting the site and
+			in replying to people who write to me. Where you ask about work, I also
+			use your details to take the steps you have asked for before any
+			agreement is made.
+		</p>
+
+		<h2>Where it goes</h2>
+		<p>
+			GitHub, Cloudflare, Microsoft and Calendly may process data outside the
+			UK and the UAE, including in the United States. Each does so under its
+			own safeguards for international transfers. I do not sell personal data
+			or share it with anyone else.
+		</p>
+
+		<h2>Your rights</h2>
+		<p>
+			You can ask for a copy of your data, or ask me to correct it, delete it
+			or stop using it. You can also object to how I use it. To make a request
+			or a complaint, email me at the address above. I will acknowledge a
+			complaint within 30 days and tell you what I have done about it.
+		</p>
+		<p>
+			If you are not satisfied, you can complain to a regulator. In the UK that
+			is the <a
+				href="https://ico.org.uk/make-a-complaint/"
+				target="_blank"
+				rel="noopener noreferrer">Information Commissioner's Office</a
+			>. In the UAE it is the federal authority responsible for personal data
+			protection.
+		</p>
+		<p class="meta">Last updated 9 December 2026.</p>
 	</div>
 </Base>

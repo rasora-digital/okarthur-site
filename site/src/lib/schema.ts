@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL } from './site';
+
 /** Stable identifier so Article.author and WebSite can point at the Person
  * rather than restating it. */
 export const PERSON_ID = 'https://okarthur.com/#person';
@@ -10,7 +12,7 @@ export const person = {
 	honorificSuffix: 'CEng FICE FCIHT MIAM',
 	url: 'https://okarthur.com',
 	image: 'https://okarthur.com/steven-yule.jpg',
-	email: 'steven@okarthur.com',
+	email: CONTACT_EMAIL,
 	address: {
 		'@type': 'PostalAddress',
 		addressLocality: 'Dubai',
