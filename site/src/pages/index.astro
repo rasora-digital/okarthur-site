@@ -52,7 +52,6 @@ const gateways = [
 	titleIsComplete
 	description="Chartered civil engineer in Dubai. Digital, data and AI for owners delivering more than one development at once. Review, advisory and board work."
 	schema={[website]}
-	sheet="Home"
 >
 	<div class="cover">
 		<div class="cover-main">
@@ -62,8 +61,7 @@ const gateways = [
 				once.
 			</h1>
 			<p class="meta hero-credentials">
-				CEng FICE FCIHT MIAM. ICE UAE Country Representative and ICE Policy
-				Fellow.
+				CEng FICE FCIHT MIAM. Non-executive director of Thomas Telford Ltd.
 			</p>
 			<p class="standfirst">
 				I am Steven Yule, a chartered civil engineer based in Dubai. I lead
@@ -86,20 +84,41 @@ const gateways = [
 			</figure>
 		</div>
 
-		<nav class="agenda" aria-label="Main sections">
-			<div class="agenda-title">Three ways in</div>
+		<div class="cover-side">
+			<nav class="agenda" aria-label="Main sections">
+				<div class="agenda-title">Three ways in</div>
+				{
+					gateways.map((gateway, index) => (
+						<a class="agenda-row" href={gateway.href}>
+							<span class="agenda-num">{index + 1}</span>
+							<span>
+								<span class="agenda-label">{gateway.label}</span>
+								<span class="agenda-teaser">{gateway.teaser}</span>
+							</span>
+						</a>
+					))
+				}
+			</nav>
+
 			{
-				gateways.map((gateway, index) => (
-					<a class="agenda-row" href={gateway.href}>
-						<span class="agenda-num">{index + 1}</span>
-						<span>
-							<span class="agenda-label">{gateway.label}</span>
-							<span class="agenda-teaser">{gateway.teaser}</span>
-						</span>
-					</a>
-				))
+				latest && (
+					<section class="latest" aria-labelledby="latest-title">
+						<h2 class="latest-title" id="latest-title">
+							Latest note
+						</h2>
+						<a class="latest-note" href={`/notes/${latest.id}/`}>
+							<span class="latest-note-title">{latest.data.title}</span>
+							<span class="latest-note-date">
+								{dateFormatter.format(latest.data.pubDate)}
+							</span>
+							<span class="latest-note-summary">
+								{latest.data.description}
+							</span>
+						</a>
+					</section>
+				)
 			}
-		</nav>
+		</div>
 	</div>
 
 	<div class="band">
@@ -112,14 +131,4 @@ const gateways = [
 			time to use them.
 		</p>
 	</div>
-
-
-	{
-		latest && (
-			<p class="meta hero-latest">
-				Latest note. <a href={`/notes/${latest.id}`}>{latest.data.title}</a>,{' '}
-				{dateFormatter.format(latest.data.pubDate)}.
-			</p>
-		)
-	}
 </Base>
