@@ -48,6 +48,8 @@ approved, page by page:
 
 ## Deliberately excluded from the site
 
-The CV's personal email, mobile number, employer name, revenue figures and
-headcount figures were **not** published. The public contact address is
-`steven@okarthur.com`. Do not reintroduce the others.
+The CV's mobile number, employer name, revenue figures and headcount
+figures were **not** published. The CV's personal email was also kept off
+the site until December 2026, when Steven made stevenyule1@outlook.com the
+public contact address in place of `steven@okarthur.com`. Do not
+reintroduce the others.

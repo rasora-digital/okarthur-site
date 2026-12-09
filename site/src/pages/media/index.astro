@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { CONTACT_EMAIL } from '../../lib/site';
 ---
 
 <Base
@@ -69,6 +70,9 @@ import Base from '../../layouts/Base.astro';
 				What owners should test before a digital or AI procurement goes to
 				market.
 			</li>
+			<li>
+				Integration on complex projects, and who answers for the whole.
+			</li>
 			<li>Data in capital programme delivery and handover.</li>
 			<li>Whole-life asset decisions.</li>
 			<li>What makes a model of an asset worth relying on.</li>
@@ -83,9 +87,9 @@ import Base from '../../layouts/Base.astro';
 
 		<h2>Enquiries</h2>
 		<p>
-			Email <a href="mailto:steven@okarthur.com">steven@okarthur.com</a> and
-			mark the message as a press enquiry. Media requests get an answer on
-			availability the same day.
+			Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> and mark
+			the message as a press enquiry. I will reply about my availability as
+			soon as I can.
 		</p>
 	</div>
 </Base>

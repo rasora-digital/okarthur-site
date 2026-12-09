@@ -276,8 +276,16 @@ cannot read. Bump the version and checksum together.
 
 ## Facts that are easy to get wrong
 
-The public contact address is steven@okarthur.com. `hello@okarthur.com` is
-wrong wherever it appears.
+The public contact address is stevenyule1@outlook.com, set once as
+`CONTACT_EMAIL` in `site/src/lib/site.ts` and repeated by hand only in
+`llms.txt`, `humans.txt` and `.well-known/security.txt`. It replaced
+steven@okarthur.com in December 2026, when Steven decided to close the
+Google Workspace mailbox behind the domain. `hello@okarthur.com` and
+steven@okarthur.com are wrong wherever they appear.
+
+The footer's copyright names Steven Yule, not OkArthur. OkArthur is the name
+of his practice and is not a company, so nothing on the site asserts an
+incorporated entity.
 
 `site/public/.well-known/security.txt` is the real one.
 

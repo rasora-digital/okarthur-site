@@ -3,7 +3,12 @@
  * one is a one-line edit.
  */
 
-export const CONTACT_EMAIL = 'steven@okarthur.com';
+/**
+ * The public contact address. It moved from steven@okarthur.com to Steven's
+ * Outlook address in December 2026, when the Google Workspace mailbox behind
+ * okarthur.com was due to close. Every page reads it from here.
+ */
+export const CONTACT_EMAIL = 'stevenyule1@outlook.com';
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/stevenyule';
 
