@@ -26,6 +26,12 @@ const entries: ElsewhereEntry[] = [
 		date: '2026-11',
 	},
 	{
+		title: 'Beyond Engineering: Mega Entertainment Venues',
+		url: 'https://www.ice.org.uk/events/recorded-lectures/beyond-engineering-mega-entertainment-venues',
+		source: 'Institution of Civil Engineers, recorded lecture, moderator',
+		date: '2026-11-04',
+	},
+	{
 		title: 'The long-term consequences of a really good idea',
 		url: 'https://www.ice.org.uk/news-views-insights/inside-infrastructure/the-long-term-consequences-of-a-really-good-idea',
 		source: 'Institution of Civil Engineers, Inside Infrastructure',
