@@ -71,9 +71,9 @@ not "tidy them away" as unused.
     site/src/lib/elsewhere.ts  writing and talks published by others, read
                                by the elsewhere page in full and by the Notes
                                index for its seven most recent
-    site/src/lib/site.ts       contact email, LinkedIn URL, the Calendly
-                               booking URL and the default revision date,
-                               each set once and used by the layout
+    site/src/lib/site.ts       contact email, LinkedIn URL and the Calendly
+                               booking URL, each set once and used by the
+                               layout
     site/src/styles/global.css the whole design, in the Steven Yule deck
                                style, the site's only stylesheet
     site/public/               copied verbatim into dist
@@ -126,10 +126,16 @@ portfolio drawing and the two Review drawings are SVGs made by
 never cropped or recoloured.
 
 The masthead carries an email action and a "Book 30 minutes" link to
-Calendly, and the footer is a drawing title block whose Revised date comes
-from `SITE_REVISED` in `site.ts` unless a page passes `revised`. Bump it when
-the site-wide design or copy changes. There is no fade-in on scroll and no
+Calendly. The footer is one line, the copyright and links to Contact,
+LinkedIn, Media, Privacy and Terms. The drawing title block that carried a
+sheet name and a revised date was removed in December 2026 at Steven's
+request, along with `SITE_REVISED` and the `sheet` and `revised` props, so
+there is no site-wide date to bump. There is no fade-in on scroll and no
 client script. The stylesheet is the design.
+
+Home shows the three ways in and, under them, the newest note with its date
+and description. The newest is the published note with the latest
+`pubDate`, so it changes when a note is added.
 
 The portrait crops `steven-yule-portrait-360` and `-720`, in WebP and JPEG,
 were cut once from `steven-yule.jpg` with sharp and are committed. The press

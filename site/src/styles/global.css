@@ -6,8 +6,9 @@
    what exists today. Red carries the page's own point and anything proposed,
    one idea per area. Rules carry the structure and every corner is square.
    Isometric line drawings, drawn to the same rules as the decks, show one
-   idea each in red. The datum, the margin annotations and the title-block
-   footer are kept from Datum, the design this replaced in November 2026.
+   idea each in red. The datum and the margin annotations are kept from
+   Datum, the design this replaced in November 2026. Its title-block footer
+   was removed in December 2026.
 
    Contents
      1. Fonts
@@ -431,61 +432,6 @@ main {
 	border-top: 1px solid var(--rule);
 }
 
-/* The title block. Cells share hairlines the way a drawing sheet's do: the
-   block is filled with the rule colour and each cell paints the paper back
-   over it, so the 1px gaps become the lines. */
-.title-block {
-	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 1px;
-	background-color: var(--rule-strong);
-	border: 1px solid var(--rule-strong);
-	margin-bottom: var(--s-5);
-}
-
-@media (min-width: 48em) {
-	.title-block {
-		grid-template-columns: 1fr 2fr 1fr 2fr;
-	}
-}
-
-.tb-cell {
-	background-color: var(--paper);
-	padding: var(--s-2) var(--s-3) var(--s-3);
-	min-width: 0;
-}
-
-.tb-cell dt {
-	font-family: var(--font-mono);
-	font-size: var(--text-2xs);
-	font-weight: 700;
-	letter-spacing: var(--tracking-label);
-	color: var(--muted);
-}
-
-.tb-cell dd {
-	margin-top: var(--s-1);
-	font-size: var(--text-sm);
-	color: var(--ink);
-	overflow-wrap: anywhere;
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0 var(--s-4);
-}
-
-.footer .tb-cell a {
-	font-family: inherit;
-	font-size: inherit;
-	color: var(--ink);
-	text-decoration: underline;
-	text-decoration-color: var(--accent);
-	text-underline-offset: 0.16em;
-}
-
-.footer .tb-cell a:hover {
-	color: var(--accent);
-}
-
 .footer-inner {
 	display: flex;
 	flex-wrap: wrap;
@@ -569,16 +515,10 @@ main {
 	text-wrap: pretty;
 }
 
-/* Post-nominals and appointments, and the pointer to the newest note. Both
-   lean on .meta for their voice and only add their own spacing. */
+/* Post-nominals and appointments. They lean on .meta for their voice and
+   only add their own spacing. */
 .hero-credentials {
 	margin-top: var(--s-5);
-	max-width: 54ch;
-	line-height: 1.6;
-}
-
-.hero-latest {
-	margin-top: var(--s-6);
 	max-width: 54ch;
 	line-height: 1.6;
 }
@@ -595,6 +535,13 @@ main {
 
 .prose > .about-photo + p {
 	margin-top: 0;
+}
+
+/* The opening of About, before the career strip. It contains the floated
+   portrait, so the strip's heading never rides up beside it. */
+.about-intro {
+	display: flow-root;
+	margin-bottom: var(--s-6);
 }
 
 @media (min-width: 40em) {
@@ -1320,9 +1267,58 @@ hr::after {
 		align-items: start;
 	}
 
-	.agenda {
+	.cover-side {
 		margin-top: var(--s-3);
 	}
+}
+
+/* The right-hand column of the cover, the three ways in and the newest
+   note under them. On a phone it follows the drawing. */
+.cover-side {
+	display: grid;
+	gap: var(--s-7);
+	align-content: start;
+}
+
+.latest-title {
+	padding-bottom: var(--s-3);
+	border-bottom: 1px solid var(--ink);
+	font-size: var(--text-sm);
+	font-weight: 700;
+	color: var(--accent);
+}
+
+.latest-note {
+	display: block;
+	padding-block: var(--s-4);
+	border-bottom: 1px solid var(--rule);
+	color: var(--ink);
+	text-decoration: none;
+}
+
+.latest-note-title {
+	display: block;
+	font-weight: 700;
+	transition: color var(--transition);
+}
+
+.latest-note-date {
+	display: block;
+	margin-top: var(--s-1);
+	font-size: var(--text-xs);
+	color: var(--muted);
+}
+
+.latest-note-summary {
+	display: block;
+	margin-top: var(--s-2);
+	font-size: var(--text-sm);
+	line-height: 1.5;
+	color: var(--muted);
+}
+
+.latest-note:hover .latest-note-title {
+	color: var(--accent);
 }
 
 .agenda-title {

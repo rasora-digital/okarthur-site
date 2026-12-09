@@ -16,10 +16,3 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/stevenyule';
  */
 export const BOOKING_URL =
 	'https://calendly.com/stevenyule1/portfolio-integration-30-minutes-clone';
-
-/**
- * The date shown as "Revised" in the footer title block of every page that
- * does not pass its own. Bump it when the site-wide design or copy changes.
- * Notes pass their own date, the updated date if there is one.
- */
-export const SITE_REVISED = new Date('2026-11-23');

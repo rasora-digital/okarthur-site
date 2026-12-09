@@ -4,7 +4,6 @@ import Base from '../layouts/Base.astro';
 
 <Base
 	title="About Steven Yule, chartered civil engineer"
-	sheet="About"
 	description="Steven Yule, chartered civil engineer in Dubai, with 17 years making digital and AI useful on live capital programmes across the GCC and the UK."
 >
 	<div class="page-head">
@@ -13,6 +12,42 @@ import Base from '../layouts/Base.astro';
 		<p class="lede">
 			A chartered civil engineer who thinks in systems, across the whole life
 			of what gets built.
+		</p>
+	</div>
+	<div class="prose about-intro">
+		<picture class="about-photo">
+			<source
+				type="image/webp"
+				srcset="/steven-yule-portrait-360.webp 360w, /steven-yule-portrait-720.webp 720w"
+				sizes="(min-width: 40em) 13rem, 9rem"
+			/>
+			<img
+				class="portrait"
+				src="/steven-yule-portrait-360.jpg"
+				srcset="/steven-yule-portrait-360.jpg 360w, /steven-yule-portrait-720.jpg 720w"
+				sizes="(min-width: 40em) 13rem, 9rem"
+				alt="Steven Yule"
+				width="360"
+				height="450"
+			/>
+		</picture>
+		<p>
+			I lead digital, data and AI work for infrastructure at director level,
+			based in Dubai. For 17 years I have worked in the Gulf and the UK on
+			making technology useful once it meets a live capital programme.
+		</p>
+		<p>
+			Thinking in systems means looking first at how the parts of something
+			depend on each other. A bridge, a utility network and a city district
+			only do their job when their parts work together. A decision that suits
+			one part can cost another. The cost often appears years later, or on a
+			different part of the programme.
+		</p>
+		<p>
+			Integration is the work of making those parts run as one. I set out who
+			should answer for it in the note <a
+				href="/notes/who-answers-for-the-whole/">Who answers for the whole</a
+			>. I learned it over four chapters of work, shown below.
 		</p>
 	</div>
 	<h2 class="section-title">From an asset to a city</h2>
@@ -92,27 +127,6 @@ import Base from '../layouts/Base.astro';
 	</div>
 
 	<div class="prose">
-		<picture class="about-photo">
-			<source
-				type="image/webp"
-				srcset="/steven-yule-portrait-360.webp 360w, /steven-yule-portrait-720.webp 720w"
-				sizes="(min-width: 40em) 13rem, 9rem"
-			/>
-			<img
-				class="portrait"
-				src="/steven-yule-portrait-360.jpg"
-				srcset="/steven-yule-portrait-360.jpg 360w, /steven-yule-portrait-720.jpg 720w"
-				sizes="(min-width: 40em) 13rem, 9rem"
-				alt="Steven Yule"
-				width="360"
-				height="450"
-			/>
-		</picture>
-		<p>
-			I lead digital, data and AI work for infrastructure at director level,
-			based in Dubai. For 17 years I have worked in the Gulf and the UK on
-			making technology useful once it meets a live capital programme.
-		</p>
 		<p>
 			I have built and led teams in digital strategy, data engineering, data
 			science and software delivery. I also ran a regional digital and data

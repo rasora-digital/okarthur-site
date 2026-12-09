@@ -2,12 +2,7 @@
 import JsonLd from '../components/JsonLd.astro';
 import Seo from '../components/Seo.astro';
 import { FEED_TITLE, FEED_PATH } from '../lib/feed';
-import {
-	BOOKING_URL,
-	CONTACT_EMAIL,
-	LINKEDIN_URL,
-	SITE_REVISED,
-} from '../lib/site';
+import { BOOKING_URL, CONTACT_EMAIL, LINKEDIN_URL } from '../lib/site';
 import '../styles/global.css';
 
 interface Props {
@@ -22,30 +17,10 @@ interface Props {
 	noindex?: boolean;
 	/** Override the site-wide share card. */
 	image?: string;
-	/** The sheet name in the footer title block. Defaults to the title. */
-	sheet?: string;
-	/** The revision date in the footer title block. Defaults to SITE_REVISED. */
-	revised?: Date;
 }
 
-const {
-	title,
-	titleIsComplete,
-	description,
-	ogType,
-	schema,
-	noindex,
-	image,
-	sheet = title,
-	revised = SITE_REVISED,
-} = Astro.props;
-
-const revisedLabel = new Intl.DateTimeFormat('en-GB', {
-	day: 'numeric',
-	month: 'short',
-	year: 'numeric',
-}).format(revised);
-const revisedIso = revised.toISOString().slice(0, 10);
+const { title, titleIsComplete, description, ogType, schema, noindex, image } =
+	Astro.props;
 
 const path = Astro.url.pathname;
 
@@ -139,33 +114,13 @@ const isCurrent = (href: string) =>
 			</main>
 
 			<footer class="footer">
-				<!-- A drawing sheet's title block. -->
-				<dl class="title-block">
-					<div class="tb-cell">
-						<dt>Project</dt>
-						<dd>OkArthur</dd>
-					</div>
-					<div class="tb-cell">
-						<dt>Sheet</dt>
-						<dd>{sheet}</dd>
-					</div>
-					<div class="tb-cell">
-						<dt>Revised</dt>
-						<dd><time datetime={revisedIso}>{revisedLabel}</time></dd>
-					</div>
-					<div class="tb-cell">
-						<dt>Contact</dt>
-						<dd>
-							<a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-							<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer"
-								>LinkedIn</a
-							>
-						</dd>
-					</div>
-				</dl>
 				<div class="footer-inner">
 					<p>&copy; 2026 OkArthur</p>
 					<nav class="footer-nav" aria-label="Footer">
+						<a href="/contact">Contact</a>
+						<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer"
+							>LinkedIn</a
+						>
 						<a href="/media">Media</a>
 						<a href="/privacy">Privacy</a>
 						<a href="/terms">Terms</a>
