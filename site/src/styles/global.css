@@ -1468,6 +1468,17 @@ hr::after {
 	margin: 0;
 }
 
+/* The link from the About case figure to the full case study. */
+.case-link {
+	margin-top: var(--s-4);
+	font-weight: 700;
+}
+
+/* Sources at the foot of a case study, one per line with what it shows. */
+.sources li + li {
+	margin-top: var(--s-3);
+}
+
 @media (min-width: 40em) {
 	.case-row {
 		grid-template-columns: 9rem minmax(0, 1fr);
