@@ -53,9 +53,9 @@ not "tidy them away" as unused.
 
 ## Layout
 
-    site/src/pages/            routes (index, about, work, review, media,
-                               contact, privacy, terms, notes, elsewhere,
-                               rss.xml, 404)
+    site/src/pages/            routes (index, about, about/riyadh, work,
+                               review, media, contact, privacy, terms, notes,
+                               elsewhere, rss.xml, 404)
     site/src/content/notes/    notes collection, markdown, schema in
                                site/src/content.config.ts
     site/src/lib/schema.ts     shared JSON-LD Person/WebSite definitions
@@ -142,6 +142,12 @@ were cut once from `steven-yule.jpg` with sharp and are committed. The press
 photo itself stays at full size for editors.
 
 ## Pages and URLs
+
+`/about/riyadh/` is the case study for the Riyadh coordination plan, linked
+from Home, from the About case figure and from llms.txt. It is the one page
+that names Jacobs as the firm Steven worked for on the project and cites its
+public pages, by Steven's decision of 12 December 2026. It names roles in the
+team, not people. Every other page keeps to the employer firewall.
 
 Routes build as directories, so pages are served at `/about/`, not
 `/about.html`. The old `.html` URLs from the legacy site no longer exist.

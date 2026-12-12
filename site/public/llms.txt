@@ -65,6 +65,7 @@ clients in the GCC and the UK.
 - [Work](https://okarthur.com/work/): The three ways an engagement is commissioned.
 - [Independent review](https://okarthur.com/review/): The entry engagement, what it covers and what it does not, and common questions.
 - [About](https://okarthur.com/about/): Steven Yule's background, chartered status and professional roles.
+- [Riyadh case study](https://okarthur.com/about/riyadh/): AI for city-scale infrastructure coordination in Riyadh, with Steven Yule as project director, and links to the sources that verify it.
 - [Media](https://okarthur.com/media/): Standard biography, press photo and topics for comment.
 - [Notes](https://okarthur.com/notes/): Writing on digital, data and infrastructure.
 - [Published elsewhere](https://okarthur.com/elsewhere/): Articles, talks, interviews and papers published by other organisations.

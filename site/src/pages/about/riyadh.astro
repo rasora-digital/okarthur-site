@@ -1,0 +1,212 @@
+---
+import Base from '../../layouts/Base.astro';
+import { PERSON_ID } from '../../lib/schema';
+
+/* The case study for the Riyadh coordination plan. It is the one place the
+   site names Steven's former employer as the firm that did the work and cites
+   its pages, by Steven's decision of 12 December 2026. The facts come from the
+   public Jacobs and ICE pages listed under Sources. The team section names
+   roles, not people. */
+
+const TITLE = 'AI for city-scale infrastructure coordination in Riyadh';
+const DESCRIPTION =
+	'Steven Yule was project director for the AI platform that coordinates infrastructure works across Riyadh, credited with preventing over 5,000 conflicts.';
+const PUBLISHED = '2026-12-13';
+
+const sources = [
+	{
+		label: 'Jacobs case study, published 8 July 2025, archived copy',
+		note: 'Names me as project director in its team section.',
+		url: 'https://web.archive.org/web/20251213103553/https://www.jacobs.com/projects/smart-infrastructure-scale-riyadhs-ai-driven-coordination-breakthrough',
+	},
+	{
+		label: 'Jacobs case study, current page',
+		note: 'Describes the platform and reports the programme results.',
+		url: 'https://www.jacobs.com/projects/integrated-infrastructure-coordination-plan',
+	},
+	{
+		label: 'Institution of Civil Engineers, Meet the engineers',
+		note: 'Identifies me as leading the digital and data work behind the plan.',
+		url: 'https://www.ice.org.uk/what-is-civil-engineering/meet-the-engineers/steven-yule',
+	},
+];
+
+const article = {
+	'@type': 'Article',
+	headline: TITLE,
+	description: DESCRIPTION,
+	datePublished: PUBLISHED,
+	author: { '@id': PERSON_ID },
+	mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+	about: [
+		{
+			'@type': 'Thing',
+			name: 'Integrated Infrastructure Coordination Plan for the Riyadh region',
+		},
+		{ '@type': 'Place', name: 'Riyadh' },
+	],
+	citation: sources.map((source) => ({
+		'@type': 'CreativeWork',
+		name: source.label,
+		url: source.url,
+	})),
+};
+---
+
+<Base title={TITLE} description={DESCRIPTION} ogType="article" schema={[article]}>
+	<div class="page-head">
+		<div class="kicker">Case study</div>
+		<h1 class="page-title">{TITLE}</h1>
+		<p class="lede">
+			How one plan, run on an AI platform, brought the works of more than 20
+			government and utility bodies in the Riyadh region together.
+		</p>
+	</div>
+
+	<div class="prose">
+		<p>
+			I was project director for Jacobs' digital and data work on the
+			Integrated Infrastructure Coordination Plan for the Riyadh region,
+			delivered with the Riyadh Infrastructure Projects Center (RIPC). The plan
+			runs on an AI platform that uses predictive analytics and scheduling to
+			find clashes between planned works before they reach the street. Jacobs
+			reports that the programme identified and prevented more than 5,000
+			potential conflicts between projects.
+		</p>
+
+		<div class="case wide">
+			<figure class="drawing case-drawing">
+				<img
+					src="/drawings/cover-city-720.webp"
+					srcset="/drawings/cover-city-720.webp 720w, /drawings/cover-city-1440.webp 1440w"
+					sizes="(min-width: 62em) 24rem, 100vw"
+					width="720"
+					height="561"
+					decoding="async"
+					alt="Line drawing of a city district raised above its utility layer, with one service corridor marked in red."
+				/>
+			</figure>
+			<div class="case-body">
+				<div class="case-client">Riyadh Infrastructure Projects Center (RIPC)</div>
+				<div class="case-figure">More than 5,000 conflicts prevented</div>
+				<p class="case-context">
+					The first integrated infrastructure plan for the Riyadh region,
+					launched in February 2025.
+				</p>
+				<dl class="case-rows">
+					<div class="case-row">
+						<dt>Before</dt>
+						<dd>Each provider planned its own works, in its own systems.</dd>
+					</div>
+					<div class="case-row">
+						<dt>The plan</dt>
+						<dd>
+							The works of more than 20 government and utility bodies on one map
+							and one timeline.
+						</dd>
+					</div>
+					<div class="case-row">
+						<dt>The result</dt>
+						<dd>
+							Clashes settled before the works start, with fewer streets dug up
+							twice.
+						</dd>
+					</div>
+				</dl>
+			</div>
+		</div>
+
+		<h2>The problem</h2>
+		<p>
+			Riyadh issues more than 150,000 infrastructure permits a year. The city
+			is growing fast ahead of Expo 2030 and the 2034 FIFA World Cup. Each
+			service provider used to plan its own works. Their data sat in separate
+			systems. The same street could be dug up several times in a
+			year, with a closure and fresh resurfacing each time.
+		</p>
+		<p>
+			RIPC's role is to plan and coordinate that work across the region. It
+			needed one plan that every provider would work to, and a way of keeping
+			that plan true as their programmes changed.
+		</p>
+
+		<h2>What the system did</h2>
+		<p>
+			Each provider submitted its planned works. The platform checked the data
+			against a common standard and placed every project on one map and one
+			timeline. It then found the places where two projects needed the same
+			road space at the same time.
+		</p>
+		<p>
+			Predictive analytics and scheduling models proposed new dates that
+			removed those clashes, following planning rules agreed with RIPC. The
+			platform was updated every week, so the schedule kept pace with the
+			providers' plans as they changed.
+		</p>
+
+		<h2>What stayed with people</h2>
+		<p>
+			The platform found the clashes and proposed a schedule. The decisions
+			stayed with people. The providers met RIPC in a Joint Operations Working
+			Group, where they reviewed each clash and agreed which works would move.
+			They then approved the schedule. RIPC approved the plan as a whole.
+		</p>
+		<p>
+			A schedule that looks best to a model can still be wrong on the ground.
+			The people who run the networks know things the data does not hold. The
+			platform's job was to put every clash in front of them early enough to
+			settle it.
+		</p>
+
+		<h2>What changed day to day</h2>
+		<p>
+			Before the plan, road space and working time were contested site by
+			site. With it, every provider works to one shared schedule on one
+			platform. Clashes are settled in the working group before the works
+			start. Fewer streets are dug up twice, which means fewer closures and
+			less repeated resurfacing. RIPC can also see the whole programme of works
+			across the city in one place.
+		</p>
+
+		<h2>My role and the team</h2>
+		<p>
+			As project director, I shaped the vision with RIPC's leadership, held the
+			senior relationship and brought in the analytics capability the platform
+			is built on. A Jacobs team built and ran the platform. It included a
+			project lead and a technical lead, with specialists in integration, AI
+			workflows and data quality.
+		</p>
+		<p>
+			RIPC owned the plan and the methodology behind it. The service providers
+			supplied their data and made the decisions in the working group. The
+			results below belong to that whole effort.
+		</p>
+
+		<h2>Results</h2>
+		<p>
+			Jacobs reports that the programme identified and prevented more than
+			5,000 potential conflicts between projects. It also reports fewer repeat
+			excavations and road closures, with better information for RIPC to plan
+			ahead.
+		</p>
+
+		<h2>Sources</h2>
+		<ul class="sources">
+			{
+				sources.map((source) => (
+					<li>
+						<a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>. {source.note}
+					</li>
+				))
+			}
+		</ul>
+
+		<p>
+			If you are weighing a coordination or data platform decision of your
+			own, an <a href="/review/">independent review</a> is the simplest place to
+			start. Other talks and articles are listed under <a href="/elsewhere/"
+				>Published elsewhere</a
+			>.
+		</p>
+	</div>
+</Base>
