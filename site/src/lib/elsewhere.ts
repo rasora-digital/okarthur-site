@@ -7,6 +7,10 @@
  * carries one, otherwise a month or a year. It sorts as a string, newest
  * first, and an entry with no date sorts last. Check a title, a byline and a
  * date against the published page before adding an entry.
+ *
+ * If a publisher withdraws a page, link the Internet Archive's copy and end
+ * `source` with "archived copy". Jacobs withdrew its two pages between 14
+ * December 2026 and 1 January 2027, and both now show its "Access denied" page.
  */
 
 export interface ElsewhereEntry {
@@ -70,14 +74,14 @@ const entries: ElsewhereEntry[] = [
 	{
 		title:
 			'From hype to impact: how the Middle East can turn artificial intelligence ambition into real-world value',
-		url: 'https://www.jacobs.com/insights/thought-leadership/hype-impact-how-middle-east-can-turn-artificial-intelligence-ambition',
-		source: 'Jacobs, interview',
+		url: 'https://web.archive.org/web/20260713155319/https://www.jacobs.com/insights/thought-leadership/hype-impact-how-middle-east-can-turn-artificial-intelligence-ambition',
+		source: 'Jacobs, interview, archived copy',
 		date: '2026-04-19',
 	},
 	{
 		title: 'From infrastructure to experience: designing city-scale, digitally enabled entertainment',
-		url: 'https://www.jacobs.com/newsroom/news/infrastructure-experience-designing-city-scale-digitally-enabled-entertainment',
-		source: 'Jacobs, article',
+		url: 'https://web.archive.org/web/20260816195114/https://www.jacobs.com/newsroom/news/infrastructure-experience-designing-city-scale-digitally-enabled-entertainment',
+		source: 'Jacobs, article, archived copy',
 		date: '2025-12-04',
 	},
 	{

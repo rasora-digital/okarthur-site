@@ -89,7 +89,8 @@ note means updating any note that points at it.
 
 Published elsewhere entries are added to `site/src/lib/elsewhere.ts` once,
 after checking the title, the byline and the date against the published page.
-The date is as precise as the publisher gives it.
+The date is as precise as the publisher gives it. If a publisher withdraws a
+page, link the Internet Archive's copy and end `source` with "archived copy".
 
 `site/public/` holds `CNAME`, `humans.txt`, `robots.txt`, `llms.txt`,
 fonts, favicons, and `.well-known/security.txt`. Astro copies dotfiles and
@@ -237,8 +238,9 @@ change it in the script deliberately rather than padding a sentence to pass.
 load-bearing and documented in the workflow: our own domain (canonical
 tags point at routes that only exist once deployed), `linkedin.com`
 (blocks automated clients, returning 403/429 from GitHub runners), and
-`open.spotify.com`, `de.bentley.com`, `ice.org.uk`, `emerald.com` and
-`newcivilengineer.com` (same anti-bot behaviour against GitHub runners). The okarthur.com
+`open.spotify.com`, `de.bentley.com`, `ice.org.uk`, `emerald.com`,
+`newcivilengineer.com` and `ico.org.uk` (same anti-bot behaviour against
+GitHub runners). The okarthur.com
 exclusion was dropped once, in PR #39, on the mistaken belief the live
 site made it obsolete. It broke the next PR that added a page and was
 restored the same day in `90bf879`. Do not drop it again.
@@ -252,7 +254,11 @@ step names each failing link as a warning annotation and in a table in the
 job summary, so the host is visible without the raw log. A lychee crash shows
 as an error saying the report is not JSON. If one host keeps failing from
 runners while working in a browser, exclude it with a comment, as for the
-hosts above.
+hosts above. If the link fails in a browser too, the page has gone, and the
+link is what needs fixing. On 1 January 2027 the monthly run named both kinds
+at once, ico.org.uk refusing the runner and two Jacobs pages that Jacobs had
+withdrawn. An answer of 429 is accepted, because it means the host is
+rate-limiting the runner and says nothing about the page.
 
 ## Supply chain
 

@@ -24,7 +24,7 @@ approved, page by page:
    appears anywhere in `site/`. Home, Contact, Notes and the new `/review/`
    page now share the independent-review framing.
 
-2. **Legacy `.html` URLs.** The redirect rules are Cloudflare single
+2. ~~**Legacy `.html` URLs.**~~ Resolved. The redirect rules are Cloudflare single
    redirects, not anything in this repository. Measured on 30 September 2026
    with `curl -sI`:
 
@@ -35,11 +35,9 @@ approved, page by page:
    | `/notes/foundations-first/` | 301 to `/notes/`. Correct. |
    | `/privacy.html`, `/terms.html` | 404, left that way on purpose. Nobody deep-links a privacy policy. |
 
-   One gap remains. With a query string appended, `/about.html?v=1` and
-   `/notes/foundations-first.html?v=1` return 404, because the rules match
-   the full URL rather than the path. Old indexed links carry no query string,
-   so this bites only tagged links. The fix is in Cloudflare, Rules, Redirect
-   Rules: change each rule's field from URI Full to URI Path.
+   A query string no longer breaks them. Until 30 September 2026 a tagged link
+   such as `/about.html?v=1` returned 404, because the rules matched the full
+   URL. Each pattern now ends in `*`, and both forms answer 301.
 
 3. ~~**`/capabilities/` is retired.**~~ Done. The page was deleted once
    `/review/` replaced it, and a Cloudflare redirect rule now sends both

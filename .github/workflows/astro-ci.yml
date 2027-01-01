@@ -118,11 +118,20 @@ jobs:
           # newcivilengineer.com: answers 403 to runners some of the time and
           #   200 to a browser. It caused the one-off failures after #93 and
           #   #97, and the named-link report below caught it on 26 October.
-          # External links other than these are still checked.
+          # ico.org.uk: answered 403 to the runner on 1 January 2027, through
+          #   all four retries, and 200 to a request from Steven's laptop.
+          # External links other than these are still checked. Before adding a
+          # host here, open the link in a browser. The same run of 1 January
+          # named two jacobs.com pages that answered 403 to the laptop as well,
+          # with Jacobs' own "Access denied" page, while other jacobs.com pages
+          # answered 200. Those two had been withdrawn and the check was right.
           # Retries and a longer timeout absorb the brief refusals runners get
           # from some hosts. Two runs failed once and passed on re-run, after
           # #93 and #97, with every link answering normally from a browser.
-          args: --no-progress --max-retries 4 --retry-wait-time 5 --timeout 30 --exclude '^https://okarthur\.com' --exclude 'linkedin\.com' --exclude 'open\.spotify\.com' --exclude 'de\.bentley\.com' --exclude 'ice\.org\.uk' --exclude 'emerald\.com' --exclude 'newcivilengineer\.com' site/dist
+          # 429 is accepted because it says the host is rate-limiting the
+          # runner, not that the page has gone. web.archive.org sends it to
+          # automated clients. 403, 404 and 5xx still fail.
+          args: --no-progress --max-retries 4 --retry-wait-time 5 --timeout 30 --accept 200..=299,429 --exclude '^https://okarthur\.com' --exclude 'linkedin\.com' --exclude 'open\.spotify\.com' --exclude 'de\.bentley\.com' --exclude 'ice\.org\.uk' --exclude 'emerald\.com' --exclude 'newcivilengineer\.com' --exclude '^https://ico\.org\.uk' site/dist
           format: json
           output: lychee/out.json
           fail: false
