@@ -11,6 +11,8 @@
  * If a publisher withdraws a page, link the Internet Archive's copy and end
  * `source` with "archived copy". Jacobs withdrew its two pages between 14
  * December 2026 and 1 January 2027, and both now show its "Access denied" page.
+ * Prefer a copy of the page as first published, which keeps its date and its
+ * authors, over a later redesign.
  */
 
 export interface ElsewhereEntry {
@@ -74,16 +76,15 @@ const entries: ElsewhereEntry[] = [
 	{
 		title:
 			'From hype to impact: how the Middle East can turn artificial intelligence ambition into real-world value',
-		url: 'https://web.archive.org/web/20260713155319/https://www.jacobs.com/insights/thought-leadership/hype-impact-how-middle-east-can-turn-artificial-intelligence-ambition',
+		url: 'https://web.archive.org/web/20250812051244/https://www.jacobs.com/newsroom/thought-leadership/hype-impact-how-middle-east-can-turn-artificial-intelligence-ambition',
 		source: 'Jacobs, interview, archived copy',
-		/* The page itself said 19 April 2026, a date it shared with other Jacobs
-		   articles after a site migration. Modern Construction News covered it on
-		   25 July 2025 and Jacobs' image for it was named 2025 07 17. */
-		date: '2025-07',
+		/* The date on the original page, linked above. After Jacobs rebuilt its
+		   site the same article said 19 April 2026. */
+		date: '2025-07-24',
 	},
 	{
 		title: 'From infrastructure to experience: designing city-scale, digitally enabled entertainment',
-		url: 'https://web.archive.org/web/20260816195114/https://www.jacobs.com/newsroom/news/infrastructure-experience-designing-city-scale-digitally-enabled-entertainment',
+		url: 'https://web.archive.org/web/20251206091139/https://www.jacobs.com/newsroom/news/infrastructure-experience-designing-city-scale-digitally-enabled-entertainment',
 		source: 'Jacobs, article, archived copy',
 		date: '2025-12-04',
 	},
