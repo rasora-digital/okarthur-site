@@ -131,7 +131,7 @@ jobs:
           # 429 is accepted because it says the host is rate-limiting the
           # runner, not that the page has gone. web.archive.org sends it to
           # automated clients. 403, 404 and 5xx still fail.
-          args: --no-progress --max-retries 4 --retry-wait-time 5 --timeout 30 --accept 200..=299,429 --exclude '^https://okarthur\.com' --exclude 'linkedin\.com' --exclude 'open\.spotify\.com' --exclude 'de\.bentley\.com' --exclude 'ice\.org\.uk' --exclude 'emerald\.com' --exclude 'newcivilengineer\.com' --exclude '^https://ico\.org\.uk' site/dist
+          args: --no-progress --max-retries 4 --retry-wait-time 5 --timeout 30 --exclude '^https://okarthur\.com' --exclude 'linkedin\.com' --exclude 'open\.spotify\.com' --exclude 'de\.bentley\.com' --exclude 'ice\.org\.uk' --exclude 'emerald\.com' --exclude 'newcivilengineer\.com' --exclude '^https://ico\.org\.uk' site/dist
           format: json
           output: lychee/out.json
           fail: false
