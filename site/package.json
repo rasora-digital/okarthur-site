@@ -25,5 +25,11 @@
     "@resvg/resvg-js": "2.6.2",
     "subset-font": "2.10.0",
     "wawoff2": "2.0.1"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
   }
 }
