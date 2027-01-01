@@ -18,12 +18,12 @@
   },
   "dependencies": {
     "@astrojs/rss": "4.0.20",
-    "@astrojs/sitemap": "3.7.6",
-    "astro": "7.4.13"
+    "@astrojs/sitemap": "3.7.7",
+    "astro": "7.4.14"
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "subset-font": "2.9.0",
+    "subset-font": "2.10.0",
     "wawoff2": "2.0.1"
   }
 }
