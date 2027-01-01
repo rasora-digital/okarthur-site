@@ -76,7 +76,10 @@ const entries: ElsewhereEntry[] = [
 			'From hype to impact: how the Middle East can turn artificial intelligence ambition into real-world value',
 		url: 'https://web.archive.org/web/20260713155319/https://www.jacobs.com/insights/thought-leadership/hype-impact-how-middle-east-can-turn-artificial-intelligence-ambition',
 		source: 'Jacobs, interview, archived copy',
-		date: '2026-04-19',
+		/* The page itself said 19 April 2026, a date it shared with other Jacobs
+		   articles after a site migration. Modern Construction News covered it on
+		   25 July 2025 and Jacobs' image for it was named 2025 07 17. */
+		date: '2025-07',
 	},
 	{
 		title: 'From infrastructure to experience: designing city-scale, digitally enabled entertainment',
