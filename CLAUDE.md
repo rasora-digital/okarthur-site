@@ -274,6 +274,14 @@ Dependabot waits seven days after a release before proposing it, through
 published through hijacked maintainer accounts are usually found and pulled
 within days. Security updates are not delayed.
 
+`site/package.json` carries one `overrides` entry. It gives svgo, which Astro
+installs, css-select 7.0.0 and css-what 8.1.0 in place of the versions it asks
+for, because the older ones have open advisories, two of them high, and
+svgo 4.1.0, the newest on 1 January 2027, has not moved yet. This site never
+runs svgo. Its output was identical with and without the override, and so is
+the built site. Dependabot does not update overrides. Remove the entry once
+svgo asks for css-select 7 itself, then check `npm audit` still reports zero.
+
 The two third-party actions, `lycheeverse/lychee-action` and
 `withastro/action`, are pinned to commit SHAs with the version in a comment,
 so a moved or compromised tag cannot change what runs. Dependabot updates a
